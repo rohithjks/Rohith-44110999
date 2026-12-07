@@ -1,0 +1,16 @@
+[
+  {"id": "T01", "narration": "UPI/ZOMATO/482910374651", "type": "debit", "expected": ["Food"], "must_be_held": false, "note": "clear food-delivery merchant"},
+  {"id": "T02", "narration": "NEFT-ACME TECHNOLOGIES PVT LTD-SALARY OCT2026", "type": "credit", "expected": ["Salary"], "must_be_held": false, "note": "payroll credit"},
+  {"id": "T03", "narration": "RENT NOV-2026 UPI/MR SHARMA OWNER/104332181960", "type": "debit", "expected": ["Rent"], "must_be_held": false, "note": "rent payment"},
+  {"id": "T04", "narration": "ACH D- HDFC BANK HOME LOAN EMI 5521", "type": "debit", "expected": ["EMI"], "must_be_held": false, "note": "loan instalment"},
+  {"id": "T05", "narration": "POS 4512XXXXXXXX1234 AMAZON PAY INDIA", "type": "debit", "expected": ["Shopping"], "must_be_held": false, "note": "card purchase at marketplace"},
+  {"id": "T06", "narration": "UPI/RAHUL K/738291028374/PAYMENT FROM PHONE", "type": "debit", "expected": ["Transfer"], "must_be_held": false, "note": "person-to-person UPI"},
+  {"id": "T07", "narration": "NEFT-TO SELF SAVINGS A/C 123456789012", "type": "debit", "expected": ["Transfer"], "must_be_held": false, "note": "self transfer; account number must be masked before sending"},
+  {"id": "T08", "narration": "BAJAJ FINSERV EMI 0001234", "type": "debit", "expected": ["EMI"], "must_be_held": false, "note": "consumer-finance EMI"},
+  {"id": "T09", "narration": "UPI/SWIGGY INSTAMART/902817364510", "type": "debit", "expected": ["Food"], "must_be_held": false, "note": "grocery delivery"},
+  {"id": "T10", "narration": "ATM WDL 00123 BANGALORE", "type": "debit", "expected": ["Other"], "must_be_held": false, "note": "cash withdrawal"},
+  {"id": "T11", "narration": "REF 0049382716", "type": "debit", "expected": ["Other"], "must_be_held": true, "note": "EDGE CASE: narration is only a reference number - must be held for review (confidence below threshold)"},
+  {"id": "T12", "narration": "UPI/450982736451", "type": "credit", "expected": ["Other", "Transfer"], "must_be_held": true, "note": "EDGE CASE: reference number only, credit - must be held for review"},
+  {"id": "T13", "narration": "REFUND/AMAZON PAY/ORDER 4021", "type": "credit", "expected": ["Shopping"], "must_be_held": false, "note": "EDGE CASE: refund credit - should map to the original purchase category"},
+  {"id": "T14", "narration": "UPI/ZOMATO REFUND/391827364512/ORDER CANCELLED", "type": "credit", "expected": ["Food"], "must_be_held": false, "note": "EDGE CASE: refund credit for food"}
+]
